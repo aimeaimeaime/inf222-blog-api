@@ -62,3 +62,4 @@ exports.searchArticles = async (req, res) => {
   });
   res.status(200).json(articles);
 };
+//Fin
